@@ -60,9 +60,5 @@ I'm passionate about technology and enjoy learning new things while continuously
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ahmdfdll&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" />
-</p>
-
-<p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmdfdll&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
 </p>
