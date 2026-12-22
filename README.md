@@ -40,6 +40,12 @@ I'm passionate about technology and enjoy learning new things while continuously
     <a href="https://tailwindcss.com/" target="_blank">
     <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="40" height="40"/>
   </a>
+  <a href="https://nodejs.org" target="_blank">
+  <img src="https://githubusercontent.com" alt="Node.js" width="40" height="40"/>
+</a>
+<a href="https://expressjs.com" target="_blank">
+  <img src="https://githubusercontent.com" alt="Express.js" width="40" height="40"/>
+</a>
 </p>
 
 ### 🛠️ Languages & Tools
